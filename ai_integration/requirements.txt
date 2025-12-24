@@ -1,0 +1,6 @@
+adafruit-io
+google-genai
+requests
+RPLCD
+smbus2
+setuptools
